@@ -1,0 +1,39 @@
+### Cria usuários
+
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "email": "john.doe@email.com",
+  "token": "securepassword",
+  "birthDate": "1990-01-01",
+  "phone": "1234567890"
+}
+
+###### Cria eventos
+POST http://localhost:3000/api/events
+Content-Type: application/json
+
+{
+   "title": "Formatura Medicos 2025",
+   "date": "2025-01-05",
+   "description": "Formatura dos formandos de medicina 2025",
+   "location": "Buffet Belas Artes",
+   "status": "Esgotado",
+   "category": "Formatura",
+   "price": "59.99"
+}
+
+###### Lista Eventos
+GET http://localhost:3000/api/events
+Content-Type: application/json
+
+##### Faz login
+POST http://localhost:3000/api/login
+Content-Type: application/json
+
+{
+  "email": "john.doe@email.com",
+  "password": "securepassword"
+}
